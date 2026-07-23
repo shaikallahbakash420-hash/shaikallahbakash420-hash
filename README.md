@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:0000ff&height=200&section=header&text=Prudhvi%20Krishna&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:0000ff&height=200&section=header&text=Shaik%20Bakshu&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35" alt="header" />
 
 <br/>
 
@@ -8,12 +8,12 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prudhvi-krishna-raavi-64484a315)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/prudhvizz)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raaviprudhvi1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaik-bakshu)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/shaikbakshu)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikbakshu@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=PrudhviRaavi&label=Profile%20Views&color=0077B5&style=for-the-badge)
-![GitHub followers](https://img.shields.io/github/followers/PrudhviRaavi?style=for-the-badge&color=0077B5&label=Followers)
+![Profile Views](https://komarev.com/ghpvc/?username=shaikbakshu&label=Profile%20Views&color=0077B5&style=for-the-badge)
+![GitHub followers](https://img.shields.io/github/followers/shaikbakshu?style=for-the-badge&color=0077B5&label=Followers)
 
 </div>
 
@@ -91,12 +91,12 @@
 <h2 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="35"> GitHub Insights</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrudhviRaavi&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=PrudhviRaavi&background=0d1117&border=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakNum=58a6ff&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shaikbakshu&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=shaikbakshu&background=0d1117&border=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakNum=58a6ff&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrudhviRaavi&bg_color=0d1117&color=58a6ff&line=58a6ff&point=79c0ff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaikbakshu&bg_color=0d1117&color=58a6ff&line=58a6ff&point=79c0ff&area=true&hide_border=true" width="100%" />
 </p>
 
 <p align="center"><img src="./blue_divider.gif" width="100%"></p>
@@ -104,7 +104,7 @@
 <h2 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="35"> Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PrudhviRaavi/PrudhviRaavi/output/github-contribution-grid-snake.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/shaikbakshu/shaikbakshu/output/github-contribution-grid-snake.svg" alt="snake" />
 </p>
 
 <p align="center"><img src="./blue_divider.gif" width="100%"></p>
