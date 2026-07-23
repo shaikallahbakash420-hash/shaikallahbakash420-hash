@@ -9,7 +9,7 @@
   
   <text x="20" y="60" fill="#A6E3A1" font-family="monospace" font-size="14">&gt; python profile.py</text>
   
-  <text x="20" y="90" fill="#F38BA8" font-family="monospace" font-size="14">class <tspan fill="#F9E2AF">PrudhviRaavi</tspan><tspan fill="#CDD6F4">:</tspan></text>
+  <text x="20" y="90" fill="#F38BA8" font-family="monospace" font-size="14">class <tspan fill="#F9E2AF">SHAIK BAKSHU</tspan><tspan fill="#CDD6F4">:</tspan></text>
 
   <text x="40" y="115" fill="#F38BA8" font-family="monospace" font-size="14">def <tspan fill="#89B4FA">__init__</tspan><tspan fill="#CDD6F4">(self):</tspan></text>
   <text x="60" y="140" fill="#CDD6F4" font-family="monospace" font-size="14">self.name      = <tspan fill="#A6E3A1">"Prudhvi Krishna Raavi"</tspan></text>
@@ -20,7 +20,7 @@
   <text x="40" y="235" fill="#F38BA8" font-family="monospace" font-size="14">def <tspan fill="#89B4FA">say_hi</tspan><tspan fill="#CDD6F4">(self):</tspan></text>
   <text x="60" y="260" fill="#89B4FA" font-family="monospace" font-size="14">print<tspan fill="#CDD6F4">(</tspan><tspan fill="#A6E3A1">"Thanks for dropping by! Let's build together 🚀"</tspan><tspan fill="#CDD6F4">)</tspan></text>
 
-  <text x="20" y="300" fill="#CDD6F4" font-family="monospace" font-size="14">me = PrudhviRaavi()</text>
+  <text x="20" y="300" fill="#CDD6F4" font-family="monospace" font-size="14">me = SHAIK BAKSHU()</text>
   <text x="20" y="325" fill="#CDD6F4" font-family="monospace" font-size="14">me.say_hi()</text>
 
   <rect x="20" y="355" width="10" height="15" fill="#CDD6F4">
