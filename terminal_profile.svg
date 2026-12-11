@@ -12,7 +12,7 @@
   <text x="20" y="90" fill="#F38BA8" font-family="monospace" font-size="14">class <tspan fill="#F9E2AF">SHAIK BAKSHU</tspan><tspan fill="#CDD6F4">:</tspan></text>
 
   <text x="40" y="115" fill="#F38BA8" font-family="monospace" font-size="14">def <tspan fill="#89B4FA">__init__</tspan><tspan fill="#CDD6F4">(self):</tspan></text>
-  <text x="60" y="140" fill="#CDD6F4" font-family="monospace" font-size="14">self.name      = <tspan fill="#A6E3A1">"Prudhvi Krishna Raavi"</tspan></text>
+  <text x="60" y="140" fill="#CDD6F4" font-family="monospace" font-size="14">self.name      = <tspan fill="#A6E3A1">"SHAIK ALLA BASHA"</tspan></text>
   <text x="60" y="160" fill="#CDD6F4" font-family="monospace" font-size="14">self.degree    = <tspan fill="#A6E3A1">"B.Tech CSE (AI &amp; DS)"</tspan></text>
   <text x="60" y="180" fill="#CDD6F4" font-family="monospace" font-size="14">self.skills    = <tspan fill="#CDD6F4">[</tspan><tspan fill="#A6E3A1">"Python", "Full Stack Dev", "AI Engineering"</tspan><tspan fill="#CDD6F4">]</tspan></text>
   <text x="60" y="200" fill="#CDD6F4" font-family="monospace" font-size="14">self.interests = <tspan fill="#CDD6F4">[</tspan><tspan fill="#A6E3A1">"Cloud Architecture", "Data Engineering", "Web3"</tspan><tspan fill="#CDD6F4">]</tspan></text>
