@@ -5,7 +5,7 @@
   <circle cx="20" cy="15" r="5" fill="#F38BA8"/>
   <circle cx="40" cy="15" r="5" fill="#F9E2AF"/>
   <circle cx="60" cy="15" r="5" fill="#A6E3A1"/>
-  <text x="325" y="20" text-anchor="middle" fill="#CDD6F4" font-family="monospace" font-size="12">prudhvi@macbook — python3</text>
+  <text x="325" y="20" text-anchor="middle" fill="#CDD6F4" font-family="monospace" font-size="12">bakshu@macbook — python3</text>
   
   <text x="20" y="60" fill="#A6E3A1" font-family="monospace" font-size="14">&gt; python profile.py</text>
   
